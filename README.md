@@ -145,6 +145,16 @@ Each notebook is self-contained and relies on the shared `src/` modules.
 
 ---
 
+## Data and Code Availability
+
+The code for generating attributions, computing the quantitative metrics (exact-area class-specific IoU, insertion AUC, and conventional deletion AUC), and reproducing the analyses is available in this repository.
+
+Aggregated human-study results and the exact image identifiers used in both the 400-image quantitative evaluation and the three-image human study are included in the repository. Raw individual survey responses are not released to protect participant privacy.
+
+The VOC-fine-tuned ResNet-50 checkpoint and full per-image metric tables are available upon reasonable request from the corresponding author or via the repository releases.
+
+---
+
 ## License
 
 This project is released under the license specified in the `LICENSE` file.
