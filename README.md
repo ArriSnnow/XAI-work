@@ -17,7 +17,7 @@ The study compares four widely used visual explanation methods:
 - **Saliency Maps**
 - **LIME**
 
-Explanations are generated for a pretrained image classification model and evaluated through:
+Explanations are generated for an ImageNet-initialized ResNet-50 fine-tuned on PASCAL VOC 2007:
 
 1. **Objective metrics** (IoU, insertion, deletion)
 2. **Human-centered evaluation** (Likert ratings, preferences, cognitive load)
