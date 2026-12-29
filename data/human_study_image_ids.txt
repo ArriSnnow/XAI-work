@@ -1,0 +1,4 @@
+VOC 2007 validation indices used in the principal human study:
+10
+88
+122
