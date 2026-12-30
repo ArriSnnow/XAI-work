@@ -1,47 +1,18 @@
-# Data Description
+# Data
 
-## Survey
-This file contains aggregated statistics corresponding to the human-centered evaluation results reported in the paper.
+| File | Content |
+|---|---|
+| `survey_results_summary.csv` | Aggregated human-study results, with the matching table or figure in the paper |
+| `human_study_image_ids.txt` | The three images used in the principal rating trials |
+| `consent_text.md` | Participant consent and data handling |
 
-## Dataset: Pascal VOC 2007 (Validation Set)
+## PASCAL VOC 2007
 
-This project uses images from the Pascal VOC 2007 validation set for
-evaluating explainable AI methods in image classification.
+Images are not redistributed here. Download them from
+http://host.robots.ox.ac.uk/pascal/VOC/voc2007/ or through
+`torchvision.datasets.VOCDetection(year="2007", image_set="val", download=True)`.
 
-Due to dataset size and licensing considerations, the Pascal VOC dataset
-is **not included** in this repository.
-
-The dataset must be downloaded separately from the official source:
-
-http://host.robots.ox.ac.uk/pascal/VOC/voc2007/
-
----
-
-## Dataset Usage
-
-- Split used: **VOC 2007 validation set**
-- Images are used to generate visual explanations and to support
-  quantitative and human-centered evaluation of explainable AI methods.
-- Object bounding boxes are used as reference for localization-based
-  evaluation metrics.
-
----
-
-## Reproducibility
-
-To ensure reproducibility without redistributing the dataset, this
-repository provides:
-
-- A list of image IDs used in experiments:
-  `voc2007_val_image_ids.txt`
-- Jupyter notebooks that assume the standard Pascal VOC directory
-  structure under `data/`
-
-Expected directory structure after dataset download:
-
-data/
-└── VOCdevkit/
-└── VOC2007/
-├── JPEGImages/
-├── Annotations/
-└── ImageSets/
+The quantitative evaluation used the first 400 images of the official validation split,
+in the order returned by that loader. Image indices in this repository (`voc_index`) are
+zero-based positions in that order. Target classes and boxes for all 400 images are in
+`results/xai_400_class_conditioned_manifest.csv`.

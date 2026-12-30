@@ -1,4 +1,5 @@
-VOC 2007 validation indices used in the principal human study:
+# Zero-based indices in the torchvision VOCDetection loader (year 2007, image_set "val")
+# used for the three principal human-study rating trials.
 10
 88
 122

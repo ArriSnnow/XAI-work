@@ -1,0 +1,41 @@
+{
+  "note": "Covers the four methods reported in the paper. Exploratory Score-CAM and RISE runs are not part of the reported comparison and are not included.",
+  "evaluation_images": 400,
+  "input_size": 224,
+  "model": "ImageNet-pretrained ResNet-50 fine-tuned on VOC 2007",
+  "classification_task": "20-class multi-label",
+  "target_selection": "highest-scoring ground-truth VOC class",
+  "ground_truth_region": "union of bounding boxes belonging only to target VOC class",
+  "reported_methods": [
+    "Grad-CAM",
+    "LayerIG",
+    "Saliency",
+    "LIME"
+  ],
+  "layer_analysis_methods": [
+    "Grad-CAM",
+    "LayerIG"
+  ],
+  "resnet_stages": [
+    "layer1[-1]",
+    "layer2[-1]",
+    "layer3[-1]",
+    "layer4[-1]"
+  ],
+  "main_cross_method_layer": "layer4[-1]",
+  "layerig_steps": 100,
+  "lime_samples": 250,
+  "lime_segments": 50,
+  "lime_compactness": 10,
+  "lime_kernel_width": 0.25,
+  "primary_iou_budget": 0.2,
+  "iou_sensitivity_budgets": [
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3
+  ],
+  "percentile_diagnostic": 80,
+  "base_seed": 42
+}

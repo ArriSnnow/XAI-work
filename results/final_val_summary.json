@@ -1,0 +1,7 @@
+{
+  "best_epoch": 10,
+  "internal_monitor_mAP": 0.8667697086176285,
+  "official_val_loss": 0.46387027665913344,
+  "official_val_mAP": 0.8734136000939259,
+  "num_val_images": 2510
+}

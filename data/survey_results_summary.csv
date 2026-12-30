@@ -1,69 +1,51 @@
-category,metric,method,value,value_type,unit,n
-likert,clarity,Grad-CAM,3.80,mean,1-5,51
-likert,clarity,Integrated Gradients,3.75,mean,1-5,51
-likert,clarity,LIME,3.01,mean,1-5,51
-likert,clarity,Saliency,3.06,mean,1-5,51
-
-likert,relevance,Grad-CAM,3.69,mean,1-5,51
-likert,relevance,Integrated Gradients,3.83,mean,1-5,51
-likert,relevance,LIME,3.34,mean,1-5,51
-likert,relevance,Saliency,3.17,mean,1-5,51
-
-likert,trust,Grad-CAM,3.66,mean,1-5,51
-likert,trust,Integrated Gradients,3.86,mean,1-5,51
-likert,trust,LIME,3.09,mean,1-5,51
-likert,trust,Saliency,3.07,mean,1-5,51
-
-likert,usefulness,Grad-CAM,3.64,mean,1-5,51
-likert,usefulness,Integrated Gradients,3.86,mean,1-5,51
-likert,usefulness,LIME,3.11,mean,1-5,51
-likert,usefulness,Saliency,2.91,mean,1-5,51
-
-overall,mean_rating,Grad-CAM,4.16,mean,1-5,51
-overall,mean_rating,Integrated Gradients,3.83,mean,1-5,51
-overall,mean_rating,LIME,3.61,mean,1-5,51
-overall,mean_rating,Saliency,2.87,mean,1-5,51
-
-overall,mean_rating_sd,Grad-CAM,0.28,sd,1-5,51
-overall,mean_rating_sd,Integrated Gradients,0.29,sd,1-5,51
-overall,mean_rating_sd,LIME,0.30,sd,1-5,51
-overall,mean_rating_sd,Saliency,0.33,sd,1-5,51
-
-preference,time_budget_1s,Grad-CAM,69.4,percentage,%,49
-preference,time_budget_1s,Saliency,20.4,percentage,%,49
-preference,time_budget_1s,LIME,10.2,percentage,%,49
-
-preference,semantic_coherence,Integrated Gradients,54.9,percentage,%,51
-preference,semantic_coherence,Grad-CAM,51.0,percentage,%,51
-preference,semantic_coherence,Saliency,17.6,percentage,%,51
-preference,semantic_coherence,LIME,13.7,percentage,%,51
-
-cognitive_load,easiest_first,Grad-CAM,46.0,percentage,%,50
-cognitive_load,easiest_first,Integrated Gradients,27.5,percentage,%,50
-cognitive_load,easiest_first,LIME,16.0,percentage,%,50
-cognitive_load,easiest_first,Saliency,9.8,percentage,%,50
-
-cognitive_load,average_rank,Grad-CAM,1.88,mean_rank,1=best,51
-cognitive_load,average_rank,Integrated Gradients,2.37,mean_rank,1=best,51
-cognitive_load,average_rank,LIME,2.86,mean_rank,1=best,51
-cognitive_load,average_rank,Saliency,2.86,mean_rank,1=best,51
-
-preference,model_debugging_best,Integrated Gradients,39.2,percentage,%,51
-preference,model_debugging_best,Grad-CAM,37.3,percentage,%,51
-preference,model_debugging_best,LIME,11.8,percentage,%,51
-preference,model_debugging_best,Saliency,11.8,percentage,%,51
-
-preference,human_interpretability_best,Integrated Gradients,41.2,percentage,%,51
-preference,human_interpretability_best,Grad-CAM,35.3,percentage,%,51
-preference,human_interpretability_best,LIME,15.7,percentage,%,51
-preference,human_interpretability_best,Saliency,7.8,percentage,%,51
-
-metric_intuitiveness,preferred_metric,IoU,54.0,percentage,%,50
-metric_intuitiveness,preferred_metric,Insertion AUC,38.0,percentage,%,50
-metric_intuitiveness,preferred_metric,Deletion AUC,8.0,percentage,%,50
-
-robustness,perceived_noise_robustness,Grad-CAM,45.1,percentage,%,51
-robustness,perceived_noise_robustness,Integrated Gradients,33.3,percentage,%,51
-robustness,perceived_noise_robustness,Saliency,17.6,percentage,%,51
-robustness,perceived_noise_robustness,LIME,3.9,percentage,%,51
-
+category,measure,option,value,sd,count,unit,n,paper_source
+rating,clarity,Grad-CAM,3.77,0.96,,mean (1-5),51,Table 3
+rating,clarity,LayerIG,3.82,0.90,,mean (1-5),51,Table 3
+rating,clarity,LIME,3.04,0.91,,mean (1-5),51,Table 3
+rating,clarity,Saliency,3.05,0.94,,mean (1-5),51,Table 3
+rating,relevance,Grad-CAM,3.75,0.88,,mean (1-5),51,Table 3
+rating,relevance,LayerIG,3.82,0.79,,mean (1-5),51,Table 3
+rating,relevance,LIME,3.31,0.84,,mean (1-5),51,Table 3
+rating,relevance,Saliency,3.14,1.02,,mean (1-5),51,Table 3
+rating,trustworthiness,Grad-CAM,3.63,0.85,,mean (1-5),51,Table 3
+rating,trustworthiness,LayerIG,3.81,0.74,,mean (1-5),51,Table 3
+rating,trustworthiness,LIME,3.06,0.98,,mean (1-5),51,Table 3
+rating,trustworthiness,Saliency,2.99,1.05,,mean (1-5),51,Table 3
+rating,usefulness,Grad-CAM,3.65,0.96,,mean (1-5),51,Table 3
+rating,usefulness,LayerIG,3.86,0.76,,mean (1-5),51,Table 3
+rating,usefulness,LIME,3.09,0.94,,mean (1-5),51,Table 3
+rating,usefulness,Saliency,2.90,1.13,,mean (1-5),51,Table 3
+rating,overall,Grad-CAM,3.70,0.81,,mean (1-5),51,Table 3
+rating,overall,LayerIG,3.83,0.70,,mean (1-5),51,Table 3
+rating,overall,LIME,3.12,0.78,,mean (1-5),51,Table 3
+rating,overall,Saliency,3.02,0.91,,mean (1-5),51,Table 3
+preference,one_second_choice,Grad-CAM,69.4,,34,percent,49,Figure 7
+preference,one_second_choice,Saliency,20.4,,10,percent,49,Figure 7
+preference,one_second_choice,LIME,10.2,,5,percent,49,Figure 7
+preference,semantic_coherence_multi_select,LayerIG,54.9,,28,percent,51,Figure 8
+preference,semantic_coherence_multi_select,Grad-CAM,51.0,,26,percent,51,Figure 8
+preference,semantic_coherence_multi_select,Saliency,17.6,,9,percent,51,Figure 8
+preference,semantic_coherence_multi_select,LIME,13.7,,7,percent,51,Figure 8
+interpretive_effort,ranked_easiest,Grad-CAM,50.0,,20,percent,40,Figure 9a
+interpretive_effort,ranked_easiest,LayerIG,27.5,,11,percent,40,Figure 9a
+interpretive_effort,ranked_easiest,LIME,12.5,,5,percent,40,Figure 9a
+interpretive_effort,ranked_easiest,Saliency,10.0,,4,percent,40,Figure 9a
+interpretive_effort,mean_rank,Grad-CAM,1.70,,,rank (1=easiest),40,Figure 9b
+interpretive_effort,mean_rank,LayerIG,2.35,,,rank (1=easiest),40,Figure 9b
+interpretive_effort,mean_rank,LIME,2.98,,,rank (1=easiest),40,Figure 9b
+interpretive_effort,mean_rank,Saliency,2.98,,,rank (1=easiest),40,Figure 9b
+preference,model_debugging,LayerIG,39.2,,20,percent,51,Figure 10a
+preference,model_debugging,Grad-CAM,37.3,,19,percent,51,Figure 10a
+preference,model_debugging,LIME,11.8,,6,percent,51,Figure 10a
+preference,model_debugging,Saliency,11.8,,6,percent,51,Figure 10a
+preference,human_interpretability,LayerIG,41.2,,21,percent,51,Figure 10b
+preference,human_interpretability,Grad-CAM,35.3,,18,percent,51,Figure 10b
+preference,human_interpretability,LIME,15.7,,8,percent,51,Figure 10b
+preference,human_interpretability,Saliency,7.8,,4,percent,51,Figure 10b
+preference,metric_intuitiveness,IoU,54.0,,27,percent,50,Figure 11a
+preference,metric_intuitiveness,Insertion AUC,38.0,,19,percent,50,Figure 11a
+preference,metric_intuitiveness,Confidence drop (deletion-based),8.0,,4,percent,50,Figure 11a
+preference,perceived_noise_stability,Grad-CAM,45.1,,23,percent,51,Figure 11b
+preference,perceived_noise_stability,LayerIG,33.3,,17,percent,51,Figure 11b
+preference,perceived_noise_stability,Saliency,17.6,,9,percent,51,Figure 11b
+preference,perceived_noise_stability,LIME,3.9,,2,percent,51,Figure 11b
