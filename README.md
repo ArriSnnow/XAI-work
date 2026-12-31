@@ -10,8 +10,8 @@ saliency** in two complementary parts:
 
 1. **Quantitative benchmark:** an ImageNet-initialized ResNet-50 fine-tuned on PASCAL VOC
    2007, evaluated on the first 400 validation images.
-2. **Human study:** 51 participants rated explanations for three images. These were
-   generated with a separate ImageNet-pretrained ResNet-50.
+2. **Human study:** the analysis includes 51 participants, who rated explanations for three
+   images. These were generated with a separate ImageNet-pretrained ResNet-50.
 
 ## Main results (mean ± SD, 400 images)
 
@@ -42,17 +42,25 @@ Output is written to `results/statistics/`.
 | `wilcoxon_holm.csv` | Pairwise tests in the quantitative results |
 | `loo_rank_agreement.csv` | Aggregate-versus-instance rankings |
 
+## Figure 3
+
+`analysis/figure3_human_study_examples.ipynb` redraws the example images from the human study
+and can be run in Google Colab. The LIME panels are averaged over five random seeds, so they
+may differ slightly from the versions shown to participants.
+
 ## Repository structure
 
 | Path | Content |
 |---|---|
-| `analysis/` | Script for the quantitative tables and tests |
+| `analysis/quantitative_statistics.py` | Script for the quantitative tables and tests |
+| `analysis/figure3_human_study_examples.ipynb` | Notebook that redraws Figure 3 |
 | `configs/` | Training settings, attribution settings and software versions |
 | `results/exact_area_iou_per_image.csv` | IoU per image, method and pixel budget |
 | `results/faithfulness_auc_per_image.csv` | Insertion and deletion AUC per image and method |
 | `results/layer_sensitivity_summary.csv`, `results/layer_budget_sensitivity_summary.csv` | Layer sensitivity (Table A.3) |
 | `results/percentile_threshold_diagnostic_summary.csv` | 80th-percentile diagnostic |
 | `results/xai_400_class_conditioned_manifest.csv` | Target class and boxes for each of the 400 images |
+| `results/figures/` | Figure 3(a) and 3(b) |
 | `results/final_val_summary.json` | Classifier validation performance |
 | `data/` | Aggregated human-study results, image indices and consent information |
 | `legacy/` | Earlier code that does **not** produce the reported results |
@@ -67,7 +75,7 @@ included.
 ## Data and code availability
 
 This repository provides the per-image quantitative scores, the script that reproduces the
-quantitative tables and tests, the experiment settings, and aggregated human-study results.
+quantitative tables and tests, the notebook for Figure 3, the experiment settings, and aggregated human-study results.
 The fine-tuning and attribution-generation notebook is not currently included. The
 fine-tuned checkpoint is available from the corresponding author on reasonable request.
 Raw individual survey responses are not released, to protect participant privacy.
